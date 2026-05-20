@@ -1,0 +1,360 @@
+// Images sourced from Unsplash (free to use) — chosen to best represent each Rwanda destination
+export const destinations = [
+  {
+    id: 1,
+    name: 'Volcanoes National Park',
+    description:
+      'Parc des Volcans sits in the Virunga Mountains in northwest Rwanda, protecting five of the eight volcanoes in the Virunga range. It is the primary habitat of the endangered mountain gorilla and the golden monkey. The park covers 160 km² of bamboo forest, montane forest, and open grassland rising to 4,507 m at Mount Karisimbi.',
+    image: 'https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=800&q=80',
+    ],
+    category: 'wildlife',
+    highlights: ['Mountain Gorilla Trekking', 'Golden Monkey Trek', 'Dian Fossey Tomb Hike', 'Mount Bisoke Crater Lake', 'Iby\'iwacu Cultural Village'],
+    bestTime: 'Jun – Sep & Dec – Feb',
+    duration: '1–3 days',
+    location: 'Musanze District, Northern Province',
+    coords: [-1.4833, 29.5167],
+    entry: '$1,500 gorilla permit',
+  },
+  {
+    id: 2,
+    name: 'Nyungwe Forest National Park',
+    description:
+      'Nyungwe is one of Africa\'s largest and oldest montane rainforests, covering 1,019 km² in southwest Rwanda. It harbours 13 primate species including chimpanzees and Angola colobus monkeys, over 300 bird species, and the famous 70-metre-high canopy walkway suspended above the forest canopy.',
+    image: 'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?auto=format&fit=crop&w=800&q=80',
+    ],
+    category: 'nature',
+    highlights: ['Canopy Walkway (70 m high)', 'Chimpanzee Tracking', '300+ Bird Species', 'Angola Colobus Monkeys', 'Waterfall Hikes'],
+    bestTime: 'Jun – Sep',
+    duration: '2–4 days',
+    location: 'Nyamasheke & Rusizi Districts, Western Province',
+    coords: [-2.4833, 29.0167],
+    entry: '$50–$100 activity fees',
+  },
+  {
+    id: 3,
+    name: 'Akagera National Park',
+    description:
+      'Established in 1934, Akagera is Rwanda\'s only savannah park, covering 1,122 km² in the east along the Tanzanian border. After a successful conservation programme, it now hosts all of the Big Five — lion, leopard, elephant, buffalo, and rhino — alongside hippos, giraffes, zebras, and over 500 bird species.',
+    image: 'https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=80',
+    ],
+    category: 'wildlife',
+    highlights: ['Big Five Game Drives', 'Boat Safari on Lake Ihema', '500+ Bird Species', 'Night Game Drives', 'Hippo & Crocodile Watching'],
+    bestTime: 'Jun – Sep',
+    duration: '2–3 days',
+    location: 'Kayonza & Kirehe Districts, Eastern Province',
+    coords: [-1.9167, 30.7500],
+    entry: '$40/day park fee',
+  },
+  {
+    id: 4,
+    name: 'Kigali City',
+    description:
+      'Kigali, Rwanda\'s capital since independence in 1962, is consistently ranked among Africa\'s cleanest and safest cities. Set across multiple hills at 1,567 m elevation, it offers the sobering Kigali Genocide Memorial, a vibrant arts scene at Inema Arts Center, bustling Kimironko Market, and a world-class restaurant and café culture.',
+    image: 'https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=800&q=80',
+    ],
+    category: 'culture',
+    highlights: ['Kigali Genocide Memorial', 'Inema Arts Center', 'Kimironko Market', 'Nyamirambo Walking Tour', 'Presidential Palace Museum'],
+    bestTime: 'Year-round',
+    duration: '2–3 days',
+    location: 'Kigali Province (City Centre)',
+    coords: [-1.9441, 30.0619],
+    entry: 'Free (memorial $0–$5)',
+  },
+  {
+    id: 5,
+    name: 'Lake Kivu',
+    description:
+      'Lake Kivu is one of Africa\'s Great Lakes, stretching 89 km along Rwanda\'s western border with the DRC at 1,460 m altitude. The towns of Rubavu (Gisenyi) and Rusizi (Cyangugu) offer sandy beaches, boat trips to Napoleon Island, kayaking, and some of Rwanda\'s finest lakeside resorts. The lake is also known for its dissolved methane gas, which powers local electricity.',
+    image: 'https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?auto=format&fit=crop&w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80',
+    ],
+    category: 'relaxation',
+    highlights: ['Napoleon Island Boat Trip', 'Kayaking & Stand-Up Paddleboarding', 'Congo Nile Trail Cycling', 'Rubavu Beach', 'Sunset Cruises'],
+    bestTime: 'Jun – Sep',
+    duration: '2–4 days',
+    location: 'Rubavu & Rusizi Districts, Western Province',
+    coords: [-2.0000, 29.1167],
+    entry: 'Free (activities vary)',
+  },
+  {
+    id: 6,
+    name: 'Musanze Caves',
+    description:
+      'The Musanze Caves are a network of ancient lava tubes stretching over 2 km beneath the town of Musanze (Ruhengeri), formed by volcanic activity from the Virunga volcanoes thousands of years ago. The caves served as a refuge during historical conflicts and are home to thousands of bats. Guided tours explore the dramatic underground chambers.',
+    image: 'https://images.unsplash.com/photo-1520637836862-4d197d17c93a?auto=format&fit=crop&w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1520637836862-4d197d17c93a?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=800&q=80',
+    ],
+    category: 'adventure',
+    highlights: ['2 km Lava Tube Exploration', 'Thousands of Bats', 'Historical Significance', 'Twin Lakes Ruhondo & Burera', 'Musanze Town Market'],
+    bestTime: 'Year-round',
+    duration: '1 day',
+    location: 'Musanze District, Northern Province',
+    coords: [-1.4990, 29.6340],
+    entry: '$10 guided tour',
+  },
+  {
+    id: 7,
+    name: 'Gishwati-Mukura National Park',
+    description:
+      'Rwanda\'s newest national park, gazetted in 2015, protects two forest fragments in the Congo-Nile Divide. Home to chimpanzees, golden monkeys, and over 230 bird species, it is part of the Albertine Rift biodiversity hotspot. The park offers primate tracking, bird watching, and community tourism experiences.',
+    image: 'https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=80',
+    ],
+    category: 'nature',
+    highlights: ['Chimpanzee Tracking', 'Golden Monkey Trekking', '230+ Bird Species', 'Community Tourism', 'Congo-Nile Divide Views'],
+    bestTime: 'Jun – Sep',
+    duration: '1–2 days',
+    location: 'Rutsiro & Ngororero Districts, Western Province',
+    coords: [-1.9000, 29.3500],
+    entry: '$50 activity fee',
+  },
+  {
+    id: 8,
+    name: 'Twin Lakes Ruhondo & Burera',
+    description:
+      'Lakes Ruhondo and Burera are two stunning crater lakes in northern Rwanda, nestled among the Virunga foothills at over 1,700 m altitude. Surrounded by terraced hillsides, fishing villages, and papyrus swamps, they offer some of Rwanda\'s most scenic landscapes. Boat trips, kayaking, and cycling around the lakes are popular activities.',
+    image: 'https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80',
+      'https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?auto=format&fit=crop&w=800&q=80',
+    ],
+    category: 'relaxation',
+    highlights: ['Scenic Boat Trips', 'Kayaking', 'Cycling Around the Lakes', 'Fishing Village Visits', 'Virunga Volcano Views'],
+    bestTime: 'Jun – Sep & Dec – Feb',
+    duration: '1–2 days',
+    location: 'Burera District, Northern Province',
+    coords: [-1.4500, 29.7000],
+    entry: 'Free',
+  },
+];
+
+export const accommodations = [
+  {
+    id: 1,
+    name: 'Kigali Marriott Hotel',
+    location: 'Kigali',
+    price: 250,
+    rating: 4.8,
+    reviews: 312,
+    type: 'Hotels',
+    image:
+      'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80',
+    amenities: ['Pool', 'Spa', 'Restaurant', 'Gym', 'WiFi'],
+  },
+  {
+    id: 2,
+    name: 'Bisate Lodge',
+    location: 'Near Volcanoes National Park',
+    price: 1500,
+    rating: 4.7,
+    reviews: 89,
+    type: 'Lodges',
+    image:
+      'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80',
+    amenities: ['Gorilla Trekking', 'Spa', 'Restaurant', 'WiFi'],
+  },
+  {
+    id: 3,
+    name: 'Nyungwe House',
+    location: 'Nyungwe Forest',
+    price: 600,
+    rating: 4.9,
+    reviews: 145,
+    type: 'Lodges',
+    image:
+      'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=800&q=80',
+    amenities: ['Canopy Walk', 'Restaurant', 'Spa', 'WiFi'],
+  },
+  {
+    id: 4,
+    name: 'Heaven Restaurant & Boutique Hotel',
+    location: 'Kigali',
+    price: 120,
+    rating: 4.8,
+    reviews: 278,
+    type: 'Hotels',
+    image:
+      'https://images.unsplash.com/photo-1584132915803-fd1a5db59b6a?auto=format&fit=crop&w=800&q=80',
+    amenities: ['Restaurant', 'Bar', 'WiFi', 'Garden'],
+  },
+  {
+    id: 5,
+    name: 'Serena Hotel Kigali',
+    location: 'Kigali',
+    price: 320,
+    rating: 4.6,
+    reviews: 201,
+    type: 'Hotels',
+    image:
+      'https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=800&q=80',
+    amenities: ['Pool', 'Spa', 'Restaurant', 'Conference', 'WiFi'],
+  },
+  {
+    id: 6,
+    name: 'Lake Kivu Serena Hotel',
+    location: 'Gisenyi',
+    price: 280,
+    rating: 4.5,
+    reviews: 167,
+    type: 'Hotels',
+    image:
+      'https://images.unsplash.com/photo-1455587734955-081b22074882?auto=format&fit=crop&w=800&q=80',
+    amenities: ['Beach', 'Pool', 'Restaurant', 'Water Sports', 'WiFi'],
+  },
+  {
+    id: 7,
+    name: 'Inzu Lodge',
+    location: 'Musanze',
+    price: 85,
+    rating: 4.4,
+    reviews: 93,
+    type: 'Guesthouses',
+    image:
+      'https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=800&q=80',
+    amenities: ['Garden', 'Restaurant', 'WiFi', 'Tours'],
+  },
+  {
+    id: 8,
+    name: 'Kivu Belt Vacation Villa',
+    location: 'Lake Kivu',
+    price: 450,
+    rating: 4.7,
+    reviews: 54,
+    type: 'Vacation Rentals',
+    image:
+      'https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?auto=format&fit=crop&w=800&q=80',
+    amenities: ['Private Pool', 'Lake View', 'Kitchen', 'WiFi'],
+  },
+];
+
+export const initialReviews = [
+  {
+    id: 1,
+    name: 'Sarah Johnson',
+    date: 'March 15, 2023',
+    location: 'Volcanoes National Park',
+    rating: 5,
+    text: 'Visiting Volcanoes National Park was a life-changing experience. Seeing the mountain gorillas in their natural habitat was incredible. Our guide was knowledgeable and ensured we had a safe and memorable trek.',
+    avatar: 'SJ',
+  },
+  {
+    id: 2,
+    name: 'Michael Chen',
+    date: 'February 28, 2023',
+    location: 'Kigali',
+    rating: 5,
+    text: 'Kigali is one of the cleanest and safest cities I\'ve visited in Africa. The genocide memorial is a sobering but important experience. The food scene is also fantastic with great local and international options.',
+    avatar: 'MC',
+  },
+  {
+    id: 3,
+    name: 'Emma Williams',
+    date: 'January 10, 2023',
+    location: 'Nyungwe Forest',
+    rating: 5,
+    text: 'Nyungwe Forest was breathtaking! The canopy walk offered incredible views, and we were lucky to see several chimpanzee families. The lodges in the area provide excellent service with beautiful surroundings.',
+    avatar: 'EW',
+  },
+];
+
+export const transportOptions = [
+  {
+    id: 1,
+    icon: 'taxi',
+    title: 'Taxis & Ride-Sharing',
+    description:
+      'Convenient taxi services available in urban areas with options for both local and international visitors.',
+    details: 'Available 24/7 in Kigali. Apps like Yego Moto and SafeMotos are popular.',
+  },
+  {
+    id: 2,
+    icon: 'bus',
+    title: 'Public Transport',
+    description:
+      'Affordable bus services connecting major cities and towns across Rwanda.',
+    details: 'Intercity buses run frequently. Tap-and-go payment available in Kigali.',
+  },
+  {
+    id: 3,
+    icon: 'car',
+    title: 'Car Rentals',
+    description:
+      'Flexible car rental options with or without drivers for exploring at your own pace.',
+    details: 'International driving license accepted. 4WD recommended for national parks.',
+  },
+  {
+    id: 4,
+    icon: 'plane',
+    title: 'Domestic Flights',
+    description:
+      "Quick connections between major destinations with Rwanda's domestic flight services.",
+    details: 'RwandAir operates domestic routes. Helicopter charters also available.',
+  },
+];
+
+export const itineraryTemplates = {
+  '3-wildlife-budget': [
+    { day: 1, title: 'Arrival in Kigali', activities: ['Arrive at Kigali International Airport', 'Check into budget guesthouse', 'Visit Kimironko Market', 'Dinner at local restaurant'] },
+    { day: 2, title: 'Kigali Exploration', activities: ['Kigali Genocide Memorial', 'Inema Arts Center', 'Nyamirambo Walking Tour', 'Street food experience'] },
+    { day: 3, title: 'Departure', activities: ['Morning city walk', 'Souvenir shopping', 'Transfer to airport'] },
+  ],
+  '3-wildlife-luxury': [
+    { day: 1, title: 'Arrival in Kigali', activities: ['Private airport transfer', 'Check into Kigali Marriott', 'Spa treatment', 'Fine dining at Heaven Restaurant'] },
+    { day: 2, title: 'Kigali & Culture', activities: ['Private Genocide Memorial tour', 'Inema Arts Center', 'Helicopter city tour', 'Rooftop dinner'] },
+    { day: 3, title: 'Departure', activities: ['Luxury breakfast', 'Last-minute shopping', 'Private airport transfer'] },
+  ],
+  '5-wildlife-midrange': [
+    { day: 1, title: 'Arrival in Kigali', activities: ['Arrive at Kigali International Airport', 'Check into hotel', 'Visit Kigali Genocide Memorial', 'Explore Kimironko Market'] },
+    { day: 2, title: 'Travel to Volcanoes', activities: ['Morning drive to Musanze', 'Check into lodge near the park', 'Cultural village visit', 'Briefing for gorilla trekking'] },
+    { day: 3, title: 'Gorilla Trekking', activities: ['Early morning gorilla trekking', 'Spend an hour with mountain gorillas', 'Return to lodge for relaxation', 'Optional golden monkey trekking'] },
+    { day: 4, title: 'Return to Kigali', activities: ['Morning at leisure', 'Drive back to Kigali', 'Afternoon city tour', 'Farewell dinner'] },
+    { day: 5, title: 'Departure', activities: ['Breakfast at hotel', 'Last-minute shopping', 'Transfer to airport'] },
+  ],
+  '7-mixed-midrange': [
+    { day: 1, title: 'Arrival in Kigali', activities: ['Airport pickup', 'Hotel check-in', 'Genocide Memorial', 'Kimironko Market'] },
+    { day: 2, title: 'Kigali City Tour', activities: ['Inema Arts Center', 'Nyamirambo neighborhood', 'Local cooking class', 'Sunset at Kigali Heights'] },
+    { day: 3, title: 'Volcanoes National Park', activities: ['Drive to Musanze', 'Lodge check-in', 'Cultural village visit', 'Gorilla trek briefing'] },
+    { day: 4, title: 'Gorilla Trekking', activities: ['Gorilla trekking experience', 'Hour with mountain gorillas', 'Afternoon relaxation', 'Golden monkey option'] },
+    { day: 5, title: 'Nyungwe Forest', activities: ['Drive to Nyungwe', 'Canopy walk', 'Chimpanzee tracking', 'Forest lodge dinner'] },
+    { day: 6, title: 'Lake Kivu', activities: ['Drive to Gisenyi', 'Boat tour on Lake Kivu', 'Island visit', 'Lakeside dinner'] },
+    { day: 7, title: 'Departure', activities: ['Morning swim', 'Drive to Kigali', 'Airport transfer'] },
+  ],
+  '10-mixed-luxury': [
+    { day: 1, title: 'Arrival in Kigali', activities: ['Private airport transfer', 'Marriott check-in', 'Welcome dinner'] },
+    { day: 2, title: 'Kigali Exploration', activities: ['Genocide Memorial', 'Inema Arts Center', 'Helicopter tour', 'Fine dining'] },
+    { day: 3, title: 'Volcanoes National Park', activities: ['Private transfer to Musanze', 'Bisate Lodge check-in', 'Spa treatment'] },
+    { day: 4, title: 'Gorilla Trekking', activities: ['Private gorilla trek', 'Hour with gorillas', 'Afternoon relaxation'] },
+    { day: 5, title: 'Golden Monkeys & Culture', activities: ['Golden monkey trek', 'Iby\'iwacu Cultural Village', 'Traditional dinner'] },
+    { day: 6, title: 'Nyungwe Forest', activities: ['Transfer to Nyungwe', 'Nyungwe House check-in', 'Canopy walk'] },
+    { day: 7, title: 'Chimpanzee Tracking', activities: ['Chimpanzee tracking', 'Bird watching', 'Forest walk'] },
+    { day: 8, title: 'Lake Kivu', activities: ['Transfer to Gisenyi', 'Serena Hotel check-in', 'Boat tour'] },
+    { day: 9, title: 'Lake Kivu Leisure', activities: ['Kayaking', 'Island hopping', 'Sunset cruise', 'Lakeside dinner'] },
+    { day: 10, title: 'Departure', activities: ['Breakfast', 'Transfer to Kigali', 'Airport departure'] },
+  ],
+};
